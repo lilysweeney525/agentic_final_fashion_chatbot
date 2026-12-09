@@ -1,0 +1,32 @@
+{
+  "polished_job_seeker": {
+    "style_presentation": "female",
+    "brands": ["Aritzia", "Everlane", "Uniqlo"],
+    "vibes": ["polished", "clean/minimal"],
+    "fit_tops": "fitted",
+    "fit_bottoms": "relaxed",
+    "colors_like": ["navy", "cream", "black"],
+    "colors_avoid": ["neon", "red"],
+    "wont_wear": ["hoodie", "sweatpants"]
+  },
+  "streetwear_cropped": {
+    "style_presentation": "gender neutral",
+    "brands": ["Nike", "Levi's", "Carhartt"],
+    "vibes": ["streetwear", "edgy"],
+    "fit_tops": "cropped",
+    "fit_bottoms": "oversized",
+    "colors_like": ["black", "olive", "gray"],
+    "colors_avoid": ["camel"],
+    "wont_wear": ["loafers"]
+  },
+  "cozy_preppy": {
+    "style_presentation": "male",
+    "brands": ["Patagonia", "Ralph Lauren"],
+    "vibes": ["cozy", "preppy"],
+    "fit_tops": "relaxed",
+    "fit_bottoms": "mix",
+    "colors_like": ["cream", "navy", "brown"],
+    "colors_avoid": ["neon"],
+    "wont_wear": ["shorts"]
+  }
+}

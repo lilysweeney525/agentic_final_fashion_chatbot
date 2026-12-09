@@ -1,0 +1,78 @@
+{
+  "class": {
+    "formality_level": 2,
+    "summary": "Comfortable, practical layers suitable for walking across campus and sitting in temperature-variable classrooms.",
+    "tips": [
+      "Prioritize breathable base layers with an outer layer you can remove indoors.",
+      "Choose comfortable closed-toe shoes for walking between buildings."
+    ],
+    "avoid": ["overly formal evening wear", "uncomfortable footwear for walking"]
+  },
+  "gym": {
+    "formality_level": 1,
+    "summary": "Breathable, moisture-wicking athletic pieces with supportive athletic shoes and weather-appropriate warm-up layers.",
+    "tips": [
+      "Use lightweight or moisture-wicking tops and flexible bottoms.",
+      "Add an athletic zip layer or puffer for cold commutes to and from the gym."
+    ],
+    "avoid": ["rigid denim", "dress shoes", "delicate knitwear"]
+  },
+  "interview": {
+    "formality_level": 5,
+    "summary": "Sharp, tailored, and conservative attire that looks put-together in person or on camera.",
+    "tips": [
+      "Aim for structured tops, tailored trousers, and clean leather footwear.",
+      "Keep outerwear polished (wool coat, trench, or blazer) rather than casual puffer or hoodie."
+    ],
+    "avoid": ["hoodies", "athletic shorts", "distressed denim", "flip-flops"]
+  },
+  "job fair": {
+    "formality_level": 4,
+    "summary": "Business-casual to smart-polished pieces that stay comfortable while standing and walking between booths.",
+    "tips": [
+      "Pair smart trousers or chinos with a structured knit, button-down, or blouse.",
+      "Wear polished yet supportive footwear since you will be on your feet."
+    ],
+    "avoid": ["gym wear", "sweatpants", "frayed casual sneakers"]
+  },
+  "date night": {
+    "formality_level": 4,
+    "summary": "Elevated, intentional pieces that balance personal style with comfort for dining or evening plans.",
+    "tips": [
+      "Lean into richer textures, clean silhouettes, or an elevated outer layer.",
+      "Match shoes to both the venue and any outdoor walking."
+    ],
+    "avoid": ["sweatpants", "athletic shorts", "beat-up running shoes"]
+  },
+  "celebration": {
+  "formality_level": 4,
+  "summary": "Dress up a notch for a celebratory meal: polished, put-together and a little festive without being black-tie.",
+  "tips": [
+    "Choose elevated textures and clean silhouettes.",
+    "Add one standout piece, such as a good coat or a bold color.",
+    "Pick shoes that look sharp but are comfortable for a long evening."
+  ],
+  "avoid": [
+    "gym or athletic wear",
+    "overly casual graphic pieces"
+  ]
+},
+  "casual hangout": {
+    "formality_level": 2,
+    "summary": "Relaxed, effortless everyday wear tailored to the weather and your personal vibe.",
+    "tips": [
+      "Mix comfortable tops and bottoms with weather-appropriate footwear.",
+      "Layer lightly if plans shift between indoors and outdoors."
+    ],
+    "avoid": ["overly stiff formal suiting"]
+  },
+  "other": {
+    "formality_level": 2,
+    "summary": "General versatile guidance: dress comfortably for the weather with clean, adaptable layers when the specific occasion is unknown.",
+    "tips": [
+      "Start with a versatile mid-formality base and add weather protection on top.",
+      "Note that specific dress codes may call for stepping formality up or down."
+    ],
+    "avoid": ["extreme formality mismatches without context"]
+  }
+}

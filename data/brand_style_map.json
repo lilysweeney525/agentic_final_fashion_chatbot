@@ -1,0 +1,14 @@
+{
+  "nike": ["athletic", "streetwear"],
+  "adidas": ["athletic", "streetwear"],
+  "aritzia": ["clean/minimal", "polished"],
+  "zara": ["polished", "edgy"],
+  "uniqlo": ["clean/minimal", "cozy"],
+  "levi's": ["vintage", "streetwear"],
+  "patagonia": ["athletic", "cozy"],
+  "lululemon": ["athletic", "clean/minimal"],
+  "everlane": ["clean/minimal", "polished"],
+  "carhartt": ["streetwear", "vintage"],
+  "ralph lauren": ["preppy", "polished"],
+  "h&m": ["clean/minimal", "edgy"]
+}

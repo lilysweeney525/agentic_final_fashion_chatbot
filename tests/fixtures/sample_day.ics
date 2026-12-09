@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//OutfitAgent//TestCalendar//EN
+BEGIN:VEVENT
+UID:evt-1@outfitagent
+DTSTART:20261208T090000
+DTEND:20261208T103000
+SUMMARY:Algorithms Class
+LOCATION:Mendel Science Center
+DESCRIPTION:Lecture with Dr. Smith (alice@example.com)
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-2@outfitagent
+DTSTART:20261208T130000
+DTEND:20261208T150000
+SUMMARY:Engineering Job Fair
+LOCATION:Connelly Center
+DESCRIPTION:Bring printed resumes for recruiter John Doe.
+END:VEVENT
+BEGIN:VEVENT
+UID:evt-3@outfitagent
+DTSTART:20261208T190000
+DTEND:20261208T210000
+SUMMARY:Date Night Dinner
+LOCATION:Downtown Wayne
+DESCRIPTION:Table under Alex's name.
+END:VEVENT
+END:VCALENDAR
